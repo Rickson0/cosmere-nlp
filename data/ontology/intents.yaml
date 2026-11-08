@@ -84,10 +84,6 @@ intent_labels:
       - "not (incorrect|wrong|false)"
       - "won'?t say no"
 
-  # ─────────────────────────────────────────────────────────────────
-  # EVASIVE — recusa de engajar com a pergunta
-  # (NOT: "maybe", "perhaps", "I don't know" — essas são muletas)
-  # ─────────────────────────────────────────────────────────────────
   - name: EVASIVE
     priority: 4
     description: "Recusa de engajar — foge da pergunta sem RAFO"
@@ -111,10 +107,6 @@ intent_labels:
       - "beyond (the|my) scope"
       - "out of scope"
 
-  # ─────────────────────────────────────────────────────────────────
-  # ANNOTATION — anotação genuína (o autor admite que a pergunta é nova)
-  # (NOT: "interesting", "huh", "hmm", "makes sense" — muletas)
-  # ─────────────────────────────────────────────────────────────────
   - name: ANNOTATION
     priority: 5
     description: "Autor admite que a pergunta é nova e pode virar canon"
