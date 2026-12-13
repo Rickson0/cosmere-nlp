@@ -22,7 +22,7 @@ def build_gazetteer(ontology):
 
             for alias in [name] + item.get("aliases", []):
                 if requires_caps:
-                    caps_gaz[alias] = (category, name.lower())       # ← SEM .lower()
+                    caps_gaz[alias] = (category, name.lower())
                 else:
                     aliases_gaz[alias.lower()] = (category, name.lower())
 

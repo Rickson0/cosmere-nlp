@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1797104964180-9v8gcm64",
+    "kind": "trace",
+    "title": "Trace: salvar_no_banco.py",
+    "description": "python - 5 steps",
+    "timestamp": 1797104964180,
+    "sourcePath": "/home/rickson/cosmere-nlp/src/preprocessing/salvar_no_banco.py",
+    "language": "python",
+    "snapshotFile": "1797104964180-9v8gcm64.json"
+  },
+  {
+    "id": "1797104444682-j372vio2",
+    "kind": "trace",
+    "title": "Trace: salvar_no_banco.py",
+    "description": "python - 5 steps",
+    "timestamp": 1797104444682,
+    "sourcePath": "/home/rickson/cosmere-nlp/src/preprocessing/salvar_no_banco.py",
+    "language": "python",
+    "snapshotFile": "1797104444682-j372vio2.json"
+  },
+  {
+    "id": "1797084085906-h9ln6nqu",
+    "kind": "trace",
+    "title": "Trace: salvar_no_banco.py",
+    "description": "python - 0 steps",
+    "timestamp": 1797084085906,
+    "sourcePath": "/home/rickson/cosmere-nlp/src/preprocessing/salvar_no_banco.py",
+    "language": "python",
+    "snapshotFile": "1797084085906-h9ln6nqu.json"
+  },
+  {
+    "id": "1797083817807-ev6khtiv",
+    "kind": "trace",
+    "title": "Trace: salvar_no_banco.py",
+    "description": "python - 5 steps",
+    "timestamp": 1797083817807,
+    "sourcePath": "/home/rickson/cosmere-nlp/src/preprocessing/salvar_no_banco.py",
+    "language": "python",
+    "snapshotFile": "1797083817807-ev6khtiv.json"
+  }
+]

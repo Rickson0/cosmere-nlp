@@ -1,0 +1,70 @@
+{
+  "kind": "trace",
+  "entry": {
+    "id": "1797104444682-j372vio2",
+    "kind": "trace",
+    "title": "Trace: salvar_no_banco.py",
+    "description": "python - 5 steps",
+    "timestamp": 1797104444682,
+    "sourcePath": "/home/rickson/cosmere-nlp/src/preprocessing/salvar_no_banco.py",
+    "language": "python",
+    "snapshotFile": "1797104444682-j372vio2.json"
+  },
+  "trace": {
+    "language": "python",
+    "code": "import json\nimport polars as pl\narquivo = json.load(open('data/raw/wobs_raw.json'))\n\nresultado = []\n\n\ndef ler_json(arquivo, key=None, dicionarios=None):\n\n    for valor in arquivo:\n        if isinstance(valor, dict):\n            dicionarios = {}\n            for key, value in valor.items():\n                if isinstance(value, (list, dict)):\n                    ler_json(valor[key], key, dicionarios)\n                dicionarios[key] = value\n            resultado.append(dicionarios)\n        elif dicionarios is not None:\n            dicionarios[key] = [] + [valor]\n\n\nler_json(arquivo)\n\ndf = pl.DataFrame(resultado)\nprint(df)\n",
+    "files": {
+      "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797104444221.py": "import json\nimport polars as pl\narquivo = json.load(open('data/raw/wobs_raw.json'))\n\nresultado = []\n\n\ndef ler_json(arquivo, key=None, dicionarios=None):\n\n    for valor in arquivo:\n        if isinstance(valor, dict):\n            dicionarios = {}\n            for key, value in valor.items():\n                if isinstance(value, (list, dict)):\n                    ler_json(valor[key], key, dicionarios)\n                dicionarios[key] = value\n            resultado.append(dicionarios)\n        elif dicionarios is not None:\n            dicionarios[key] = [] + [valor]\n\n\nler_json(arquivo)\n\ndf = pl.DataFrame(resultado)\nprint(df)\n"
+    },
+    "steps": [
+      {
+        "step": 1,
+        "line": 0,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797104444221.py",
+        "event": "call",
+        "variables": [],
+        "functionName": "<mapmycode_1797104444221.py>",
+        "args": []
+      },
+      {
+        "step": 2,
+        "line": 1,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797104444221.py",
+        "event": "line",
+        "variables": []
+      },
+      {
+        "step": 3,
+        "line": 2,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797104444221.py",
+        "event": "line",
+        "variables": []
+      },
+      {
+        "step": 4,
+        "line": 2,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797104444221.py",
+        "event": "exception",
+        "variables": [],
+        "functionName": "<mapmycode_1797104444221.py>"
+      },
+      {
+        "step": 5,
+        "line": 2,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797104444221.py",
+        "event": "return",
+        "variables": [],
+        "functionName": "<mapmycode_1797104444221.py>",
+        "returnValue": null
+      }
+    ],
+    "annotations": {
+      "hist": [],
+      "ignoreFunctionTree": [],
+      "functionTreeOnce": [],
+      "skipFunction": []
+    },
+    "error": "ModuleNotFoundError: No module named 'polars'",
+    "totalSteps": 5
+  }
+}

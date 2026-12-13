@@ -39,4 +39,4 @@ def extract_answer_text(wob):
         speaker = line.get("speaker", "").lower().strip()
         if speaker == membro_staff.get(speaker,'').lower().strip():
             parts.append(strip_html(line["text"]))
-    return " ".join(parts)
+    return "".join(parts)

@@ -1,0 +1,70 @@
+{
+  "kind": "trace",
+  "entry": {
+    "id": "1797104964180-9v8gcm64",
+    "kind": "trace",
+    "title": "Trace: salvar_no_banco.py",
+    "description": "python - 5 steps",
+    "timestamp": 1797104964180,
+    "sourcePath": "/home/rickson/cosmere-nlp/src/preprocessing/salvar_no_banco.py",
+    "language": "python",
+    "snapshotFile": "1797104964180-9v8gcm64.json"
+  },
+  "trace": {
+    "language": "python",
+    "code": "import json\nimport polars as pl\narquivo = json.load(open('data/raw/wobs_raw.json'))\n",
+    "files": {
+      "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797104964115.py": "import json\nimport polars as pl\narquivo = json.load(open('data/raw/wobs_raw.json'))\n"
+    },
+    "steps": [
+      {
+        "step": 1,
+        "line": 0,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797104964115.py",
+        "event": "call",
+        "variables": [],
+        "functionName": "<mapmycode_1797104964115.py>",
+        "args": []
+      },
+      {
+        "step": 2,
+        "line": 1,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797104964115.py",
+        "event": "line",
+        "variables": []
+      },
+      {
+        "step": 3,
+        "line": 2,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797104964115.py",
+        "event": "line",
+        "variables": []
+      },
+      {
+        "step": 4,
+        "line": 2,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797104964115.py",
+        "event": "exception",
+        "variables": [],
+        "functionName": "<mapmycode_1797104964115.py>"
+      },
+      {
+        "step": 5,
+        "line": 2,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797104964115.py",
+        "event": "return",
+        "variables": [],
+        "functionName": "<mapmycode_1797104964115.py>",
+        "returnValue": null
+      }
+    ],
+    "annotations": {
+      "hist": [],
+      "ignoreFunctionTree": [],
+      "functionTreeOnce": [],
+      "skipFunction": []
+    },
+    "error": "ModuleNotFoundError: No module named 'polars'",
+    "totalSteps": 5
+  }
+}

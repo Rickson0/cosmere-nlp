@@ -1,0 +1,27 @@
+{
+  "kind": "trace",
+  "entry": {
+    "id": "1797084085906-h9ln6nqu",
+    "kind": "trace",
+    "title": "Trace: salvar_no_banco.py",
+    "description": "python - 0 steps",
+    "timestamp": 1797084085906,
+    "sourcePath": "/home/rickson/cosmere-nlp/src/preprocessing/salvar_no_banco.py",
+    "language": "python",
+    "snapshotFile": "1797084085906-h9ln6nqu.json"
+  },
+  "trace": {
+    "language": "python",
+    "code": "import json\n\narquivo = json.load(open('data/raw/wobs_raw.json'))\n\nresultado = []\n\ndef dfs(arquivo, json, visitados):\n    \n",
+    "files": {},
+    "steps": [],
+    "annotations": {
+      "hist": [],
+      "ignoreFunctionTree": [],
+      "functionTreeOnce": [],
+      "skipFunction": []
+    },
+    "error": "IndentationError: expected an indented block after function definition on line 7 (mapmycode_1797084085835.py, line 8)",
+    "totalSteps": 0
+  }
+}

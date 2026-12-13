@@ -1,0 +1,70 @@
+{
+  "kind": "trace",
+  "entry": {
+    "id": "1797083817807-ev6khtiv",
+    "kind": "trace",
+    "title": "Trace: salvar_no_banco.py",
+    "description": "python - 5 steps",
+    "timestamp": 1797083817807,
+    "sourcePath": "/home/rickson/cosmere-nlp/src/preprocessing/salvar_no_banco.py",
+    "language": "python",
+    "snapshotFile": "1797083817807-ev6khtiv.json"
+  },
+  "trace": {
+    "language": "python",
+    "code": "import json\n\narquivo = json.loads(open('data/raw/wobs_raw.json'))\nprint(arquivo)\n",
+    "files": {
+      "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797083817517.py": "import json\n\narquivo = json.loads(open('data/raw/wobs_raw.json'))\nprint(arquivo)\n"
+    },
+    "steps": [
+      {
+        "step": 1,
+        "line": 0,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797083817517.py",
+        "event": "call",
+        "variables": [],
+        "functionName": "<mapmycode_1797083817517.py>",
+        "args": []
+      },
+      {
+        "step": 2,
+        "line": 1,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797083817517.py",
+        "event": "line",
+        "variables": []
+      },
+      {
+        "step": 3,
+        "line": 3,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797083817517.py",
+        "event": "line",
+        "variables": []
+      },
+      {
+        "step": 4,
+        "line": 3,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797083817517.py",
+        "event": "exception",
+        "variables": [],
+        "functionName": "<mapmycode_1797083817517.py>"
+      },
+      {
+        "step": 5,
+        "line": 3,
+        "file": "/home/rickson/cosmere-nlp/src/preprocessing/mapmycode_1797083817517.py",
+        "event": "return",
+        "variables": [],
+        "functionName": "<mapmycode_1797083817517.py>",
+        "returnValue": null
+      }
+    ],
+    "annotations": {
+      "hist": [],
+      "ignoreFunctionTree": [],
+      "functionTreeOnce": [],
+      "skipFunction": []
+    },
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: 'data/raw/wobs_raw.json'",
+    "totalSteps": 5
+  }
+}
